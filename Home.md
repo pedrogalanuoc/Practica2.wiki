@@ -13,11 +13,11 @@ The target of this wiki is support the delivering of an university assignment re
 
 The R code used for the analisys (most of them), cleaned.
 
-* [Dades originals.zip](https://github.com/pedrogalanuoc/Practica2/blob/master/Dades originals.zip)
+* [Dades originals.zip](https://github.com/pedrogalanuoc/Practica2/blob/master/Dades%20originals.zip)
 
 The Original dataset containing info about AirBNB offers in Barcelona. Provided by AirBNB freely under Creative Commons CC0 1.0 Universal (CC0 1.0) "Public Domain Dedication" license in [http://insideairbnb.com/get-the-data.html](http://insideairbnb.com/get-the-data.html). Compressed file.
 
-* [Dades analitzades.zip](https://github.com/pedrogalanuoc/Practica2/blob/master/Dades analitzades.zip)
+* [Dades analitzades.zip](https://github.com/pedrogalanuoc/Practica2/blob/master/Dades%20analitzades.zip)
 
 The output dataset from what the analysis was made. Compressed file.
 
