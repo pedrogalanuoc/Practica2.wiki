@@ -9,23 +9,21 @@ This project is carried by a one-man team. The developer is Pedro Galan ([pedrog
  
 The target of this wiki is support the delivering of an university assignment related to the subject "Data typology and data lify cycle". The main topic of this deliver is build a dataset using scrapping techniques and code the scraper needed to do it. In this site we could find the files associated to this deliver. Below there is a description for every file:
 
-* [/code/Scraper.py](https://github.com/pedrogalanuoc/scraperTCVD/blob/master/code/scraper.py) 
+* [/codi/RCommander.R](https://github.com/pedrogalanuoc/Practica2/blob/master/codi/RCommander.R) 
 
-The code of the scraper used. Is able to scrap the 139 pages that contains the data used to construct the dataset and write it down to a file in a .csv format
+The R code used for the analisys (most of them), cleaned.
 
-* [2016-UABDegrees.csv](https://github.com/pedrogalanuoc/scraperTCVD/blob/master/2016-UABDegrees.csv)
+* [Dades originals.zip](https://github.com/pedrogalanuoc/Practica2/blob/master/Dades originals.zip)
 
-The dataset built. Contains information about university degrees related to year 2016.
+The Original dataset containing info about AirBNB offers in Barcelona. Provided by AirBNB freely under Creative Commons CC0 1.0 Universal (CC0 1.0) "Public Domain Dedication" license in [http://insideairbnb.com/get-the-data.html](http://insideairbnb.com/get-the-data.html). Compressed file.
 
-* [README.md](https://github.com/pedrogalanuoc/scraperTCVD/blob/master/README.md)
+* [Dades analitzades.zip](https://github.com/pedrogalanuoc/Practica2/blob/master/Dades analitzades.zip)
 
-Information about updates and changes in the files in this site
+The output dataset from what the analysis was made. Compressed file.
 
-* [Preguntes Pràctica1.pdf](https://github.com/pedrogalanuoc/scraperTCVD/blob/master/Preguntes%20Practica1.pdf)
+* [Practica2.pdf](https://github.com/pedrogalanuoc/Practica2/blob/master/Practica2.pdf)
 
-Text containing the author's answers for the questions required in the TCVD subject.
+Text containing the author's analysis of the dataset and an explanation for the questions required in the Practice subject.
 
-* [LICENSE](https://github.com/pedrogalanuoc/scraperTCVD/blob/master/LICENSE)
 
-Information about the license of the Dataset contained in this repository
 
